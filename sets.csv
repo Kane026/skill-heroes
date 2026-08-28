@@ -1,0 +1,450 @@
+Code,Name,Released,API_url,Icon_url
+lea,"Limited Edition Alpha",1993-08-05,https://api.scryfall.com/sets/288bd996-960e-448b-a187-9504c1930c2c,https://svgs.scryfall.io/sets/lea.svg?1787544000
+leb,"Limited Edition Beta",1993-10-04,https://api.scryfall.com/sets/5307bd88-637c-4a5c-9801-a0d887715302,https://svgs.scryfall.io/sets/leb.svg?1787544000
+2ed,"Unlimited Edition",1993-12-01,https://api.scryfall.com/sets/cd7694b9-339c-405d-a991-14413d4f6d5c,https://svgs.scryfall.io/sets/2ed.svg?1787544000
+cei,"Intl. Collectors' Edition",1993-12-10,https://api.scryfall.com/sets/b2ab5603-659f-41ff-93cd-7abfc35aa006,https://svgs.scryfall.io/sets/cei.svg?1787544000
+ced,"Collectors' Edition",1993-12-10,https://api.scryfall.com/sets/fdde66b9-027a-43e8-9aa4-5d338f379ade,https://svgs.scryfall.io/sets/ced.svg?1787544000
+arn,"Arabian Nights",1993-12-17,https://api.scryfall.com/sets/856f63eb-e056-43e5-8a56-7a58e1608940,https://svgs.scryfall.io/sets/arn.svg?1787544000
+atq,Antiquities,1994-03-04,https://api.scryfall.com/sets/819f9678-87dd-4aba-a47b-2d553bfea21f,https://svgs.scryfall.io/sets/atq.svg?1787544000
+3ed,"Revised Edition",1994-04-11,https://api.scryfall.com/sets/45a69797-8adf-468e-a4e1-ba81fd9d66ac,https://svgs.scryfall.io/sets/3ed.svg?1787544000
+fbb,"Foreign Black Border",1994-04-11,https://api.scryfall.com/sets/60648044-9f6a-4961-81af-47a0a94dfac9,https://svgs.scryfall.io/sets/3ed.svg?1787544000
+leg,Legends,1994-06-01,https://api.scryfall.com/sets/78c50b4b-b220-455b-a2d5-cee458fa56f3,https://svgs.scryfall.io/sets/leg.svg?1787544000
+sum,"Summer Magic / Edgar",1994-06-21,https://api.scryfall.com/sets/7993c591-1361-4dcb-b2af-ac94dd8e86e8,https://svgs.scryfall.io/sets/psum.svg?1787544000
+drk,"The Dark",1994-08-01,https://api.scryfall.com/sets/a21c6836-c435-459a-81e3-22d2da174549,https://svgs.scryfall.io/sets/drk.svg?1787544000
+fem,"Fallen Empires",1994-11-01,https://api.scryfall.com/sets/cf7390b1-341a-4ae8-a325-da0f5f322f13,https://svgs.scryfall.io/sets/fem.svg?1787544000
+4bb,"Fourth Edition Foreign Black Border",1995-04-01,https://api.scryfall.com/sets/daa633b3-2bdb-48a2-a40e-3de16b6e41a5,https://svgs.scryfall.io/sets/4ed.svg?1787544000
+4ed,"Fourth Edition",1995-04-01,https://api.scryfall.com/sets/2dd259d4-dc13-4956-a2dc-3e1d70b4a743,https://svgs.scryfall.io/sets/4ed.svg?1787544000
+ice,"Ice Age",1995-06-03,https://api.scryfall.com/sets/b0e08eea-5c01-4406-a6e2-dcd09c5e5b67,https://svgs.scryfall.io/sets/ice.svg?1787544000
+chr,Chronicles,1995-07-01,https://api.scryfall.com/sets/985eab7d-655a-4cb0-ba74-d48c8dcfb3d4,https://svgs.scryfall.io/sets/chr.svg?1787544000
+rin,Rinascimento,1995-08-01,https://api.scryfall.com/sets/4c53f6a5-90a1-44d6-a21b-bfa9dafba9e8,https://svgs.scryfall.io/sets/rin.svg?1787544000
+ren,Renaissance,1995-08-01,https://api.scryfall.com/sets/bec33d25-cf6f-460f-918d-29b3009686bb,https://svgs.scryfall.io/sets/ren.svg?1787544000
+hml,Homelands,1995-10-01,https://api.scryfall.com/sets/5ac1f606-e682-46e9-ad0f-122a3783581b,https://svgs.scryfall.io/sets/hml.svg?1787544000
+ptc,"Pro Tour Collector Set",1996-05-01,https://api.scryfall.com/sets/d909bcc0-dda6-4802-a5bc-a8e57ddd4dea,https://svgs.scryfall.io/sets/default.svg?1787544000
+all,Alliances,1996-06-10,https://api.scryfall.com/sets/64987b06-4a5c-443d-b560-ff5691744582,https://svgs.scryfall.io/sets/all.svg?1787544000
+rqs,"Rivals Quick Start Set",1996-07-01,https://api.scryfall.com/sets/8a407de5-5d19-44ad-ad77-6417c5ee6083,https://svgs.scryfall.io/sets/default.svg?1787544000
+mir,Mirage,1996-10-08,https://api.scryfall.com/sets/5f06acf3-8123-4a78-b2e7-089b0b775a4a,https://svgs.scryfall.io/sets/mir.svg?1787544000
+mgb,"Multiverse Gift Box",1996-11-01,https://api.scryfall.com/sets/fe04d7bf-1965-45e8-8de1-4bfc5b636d5f,https://svgs.scryfall.io/sets/vis.svg?1787544000
+itp,"Introductory Two-Player Set",1996-12-31,https://api.scryfall.com/sets/ebcaf6a7-c14c-4479-a228-2b24b6c11c9e,https://svgs.scryfall.io/sets/x2ps.svg?1787544000
+vis,Visions,1997-02-03,https://api.scryfall.com/sets/2c32f1a9-7921-4826-bea0-80bbac70532c,https://svgs.scryfall.io/sets/vis.svg?1787544000
+5ed,"Fifth Edition",1997-03-24,https://api.scryfall.com/sets/5afd2f4b-8309-4f45-a2b2-3785018474cb,https://svgs.scryfall.io/sets/5ed.svg?1787544000
+por,Portal,1997-05-01,https://api.scryfall.com/sets/478c47df-5058-4ce6-830e-7e80732b2ca9,https://svgs.scryfall.io/sets/por.svg?1787544000
+wth,Weatherlight,1997-06-09,https://api.scryfall.com/sets/700997ac-add2-4ce2-992e-5efa0fdfc0e9,https://svgs.scryfall.io/sets/wth.svg?1787544000
+tmp,Tempest,1997-10-14,https://api.scryfall.com/sets/10df3a67-178e-4363-8668-34f0e6edf2a7,https://svgs.scryfall.io/sets/tmp.svg?1787544000
+jgp,"Judge Gift Cards 1998",1998-01-01,https://api.scryfall.com/sets/804c01dd-4714-440a-950e-2f2130d781f3,https://svgs.scryfall.io/sets/default.svg?1787544000
+sth,Stronghold,1998-03-02,https://api.scryfall.com/sets/5c83396a-d386-4367-926b-571a75b086a3,https://svgs.scryfall.io/sets/sth.svg?1787544000
+exo,Exodus,1998-06-15,https://api.scryfall.com/sets/1401f7af-2e71-476d-9813-991084ed0bb9,https://svgs.scryfall.io/sets/exo.svg?1787544000
+p02,"Portal Second Age",1998-06-24,https://api.scryfall.com/sets/ac67f18a-4f0e-407e-bab1-a9fe4f659565,https://svgs.scryfall.io/sets/p02.svg?1787544000
+ugl,Unglued,1998-08-11,https://api.scryfall.com/sets/3404fc78-6678-4cf4-bd39-4c0be3bb7baf,https://svgs.scryfall.io/sets/ugl.svg?1787544000
+usg,"Urza's Saga",1998-10-12,https://api.scryfall.com/sets/c330df40-51db-4caf-bde6-48df6c181001,https://svgs.scryfall.io/sets/usg.svg?1787544000
+ath,Anthologies,1998-11-01,https://api.scryfall.com/sets/49c9409d-5948-4c00-bd0a-bf3ebd50e23a,https://svgs.scryfall.io/sets/ath.svg?1787544000
+g99,"Judge Gift Cards 1999",1999-01-01,https://api.scryfall.com/sets/08041686-693b-4b57-9e87-76ba81f3b1a3,https://svgs.scryfall.io/sets/default.svg?1787544000
+ulg,"Urza's Legacy",1999-02-15,https://api.scryfall.com/sets/78ced61b-4b8a-4b33-b6b2-f5bd66f1a75a,https://svgs.scryfall.io/sets/ulg.svg?1787544000
+6ed,"Classic Sixth Edition",1999-04-21,https://api.scryfall.com/sets/78ee1957-d5d4-4551-acae-b1b418e8a50b,https://svgs.scryfall.io/sets/6ed.svg?1787544000
+ptk,"Portal Three Kingdoms",1999-05-01,https://api.scryfall.com/sets/2676ff2e-9d86-4b5b-b935-e84e41b0755e,https://svgs.scryfall.io/sets/ptk.svg?1787544000
+uds,"Urza's Destiny",1999-06-07,https://api.scryfall.com/sets/44f17b37-dcf8-4239-baab-1efc00cd3480,https://svgs.scryfall.io/sets/uds.svg?1787544000
+s99,"Starter 1999",1999-07-01,https://api.scryfall.com/sets/7e345c51-7a88-4c7a-8184-4e1ba493b40d,https://svgs.scryfall.io/sets/s99.svg?1787544000
+mmq,"Mercadian Masques",1999-10-04,https://api.scryfall.com/sets/385e11a4-492b-4d07-b4a6-a1409ef829b8,https://svgs.scryfall.io/sets/mmq.svg?1787544000
+brb,"Battle Royale Box Set",1999-11-12,https://api.scryfall.com/sets/81118b2a-b5c8-4fdc-830a-ce5b74eb60b9,https://svgs.scryfall.io/sets/brb.svg?1787544000
+g00,"Judge Gift Cards 2000",2000-01-01,https://api.scryfall.com/sets/0964514c-cf50-468d-9cf7-a388aff65de9,https://svgs.scryfall.io/sets/dci.svg?1787544000
+fnm,"Friday Night Magic 2000",2000-01-01,https://api.scryfall.com/sets/b9c0c822-3cac-46ec-801d-0ec322913387,https://svgs.scryfall.io/sets/default.svg?1787544000
+nem,Nemesis,2000-02-14,https://api.scryfall.com/sets/fa5d1fdb-f781-473d-b14d-50396d40d43f,https://svgs.scryfall.io/sets/nem.svg?1787544000
+s00,"Starter 2000",2000-04-01,https://api.scryfall.com/sets/1c105623-2564-40d7-a3aa-4134787fb127,https://svgs.scryfall.io/sets/s00.svg?1787544000
+pcy,Prophecy,2000-06-05,https://api.scryfall.com/sets/c233bd36-57c0-4aa2-ae6c-7aeabfb4e3ce,https://svgs.scryfall.io/sets/pcy.svg?1787544000
+btd,"Beatdown Box Set",2000-10-01,https://api.scryfall.com/sets/cdc88d15-c4de-4210-a7e4-dcc366de845f,https://svgs.scryfall.io/sets/btd.svg?1787544000
+inv,Invasion,2000-10-02,https://api.scryfall.com/sets/b9ae5e02-7726-47ca-b5e4-5ec402b41cd1,https://svgs.scryfall.io/sets/inv.svg?1787544000
+f01,"Friday Night Magic 2001",2001-01-01,https://api.scryfall.com/sets/1edf0887-20de-4e75-bce3-45d842f0066d,https://svgs.scryfall.io/sets/dci.svg?1787544000
+g01,"Judge Gift Cards 2001",2001-01-01,https://api.scryfall.com/sets/b704de85-87bd-4fa4-8bf0-df7380c83af8,https://svgs.scryfall.io/sets/dci.svg?1787544000
+mpr,"Magic Player Rewards 2001",2001-01-01,https://api.scryfall.com/sets/84cd4f76-a638-41ac-8c60-3a82d8708b5c,https://svgs.scryfall.io/sets/dci.svg?1787544000
+pls,Planeshift,2001-02-05,https://api.scryfall.com/sets/82dc193b-bd5f-4883-a93f-a4155b467ee0,https://svgs.scryfall.io/sets/pls.svg?1787544000
+7ed,"Seventh Edition",2001-04-11,https://api.scryfall.com/sets/230f38aa-9511-4db8-a3aa-aeddbc3f7bb9,https://svgs.scryfall.io/sets/7ed.svg?1787544000
+apc,Apocalypse,2001-06-04,https://api.scryfall.com/sets/e4e00913-d08d-4899-86ea-5cf631e09ce0,https://svgs.scryfall.io/sets/apc.svg?1787544000
+ody,Odyssey,2001-10-01,https://api.scryfall.com/sets/b0d90d2d-494a-4224-bfa0-36ce5ee281b1,https://svgs.scryfall.io/sets/ody.svg?1787544000
+dkm,Deckmasters,2001-12-01,https://api.scryfall.com/sets/cfcec75d-481b-4b24-bcaa-a7185cf32e15,https://svgs.scryfall.io/sets/dkm.svg?1787544000
+pr2,"Magic Player Rewards 2002",2002-01-01,https://api.scryfall.com/sets/b3978acb-8a06-4362-b835-dbda8611a48c,https://svgs.scryfall.io/sets/dci.svg?1787544000
+g02,"Judge Gift Cards 2002",2002-01-01,https://api.scryfall.com/sets/a3dc11d1-f22b-44fe-81db-3470aecb6bbc,https://svgs.scryfall.io/sets/dci.svg?1787544000
+f02,"Friday Night Magic 2002",2002-01-01,https://api.scryfall.com/sets/1037d505-8080-4f98-92c6-c9816735c172,https://svgs.scryfall.io/sets/dci.svg?1787544000
+tor,Torment,2002-02-04,https://api.scryfall.com/sets/e0b3fda1-a6ca-4996-849b-08b463d39484,https://svgs.scryfall.io/sets/tor.svg?1787544000
+jud,Judgment,2002-05-27,https://api.scryfall.com/sets/cd82de1a-36fd-4618-bfe8-b45532a582d9,https://svgs.scryfall.io/sets/jud.svg?1787544000
+prm,"Magic Online Promos",2002-06-24,https://api.scryfall.com/sets/638940fb-6be9-4be3-b83f-68d3902fbbe5,https://svgs.scryfall.io/sets/mtgo.svg?1787544000
+jp1,"Hobby Japan Promos",2002-07-01,https://api.scryfall.com/sets/05f9add2-710e-4af4-a091-732a73365bfd,https://svgs.scryfall.io/sets/default.svg?1787544000
+ons,Onslaught,2002-10-07,https://api.scryfall.com/sets/914a6c6d-cb3b-45e8-a2db-9978a2339faf,https://svgs.scryfall.io/sets/ons.svg?1787544000
+g03,"Judge Gift Cards 2003",2003-01-01,https://api.scryfall.com/sets/d77319c6-78a1-48d4-bc87-cbf4b1baed07,https://svgs.scryfall.io/sets/dci.svg?1787544000
+f03,"Friday Night Magic 2003",2003-01-01,https://api.scryfall.com/sets/338dca3f-bcaf-43f8-a5a8-0aeaa241dec5,https://svgs.scryfall.io/sets/dci.svg?1787544000
+p03,"Magic Player Rewards 2003",2003-01-01,https://api.scryfall.com/sets/dfa906ff-63d8-4065-abef-809988337288,https://svgs.scryfall.io/sets/dci.svg?1787544000
+lgn,Legions,2003-02-03,https://api.scryfall.com/sets/c2d60a18-1a81-4784-8e0c-e1de2f43c5cf,https://svgs.scryfall.io/sets/lgn.svg?1787544000
+scg,Scourge,2003-05-26,https://api.scryfall.com/sets/5133c3a1-1412-4ce6-a1f0-73b695966ded,https://svgs.scryfall.io/sets/scg.svg?1787544000
+8ed,"Eighth Edition",2003-07-28,https://api.scryfall.com/sets/cae8d29d-5979-4d8f-884d-7f3183bcc886,https://svgs.scryfall.io/sets/8ed.svg?1787544000
+mrd,Mirrodin,2003-10-02,https://api.scryfall.com/sets/1d4f90ba-8d4a-4ee5-bc2f-e2d6bffe4955,https://svgs.scryfall.io/sets/mrd.svg?1787544000
+p04,"Magic Player Rewards 2004",2004-01-01,https://api.scryfall.com/sets/5ba81c6d-2344-4760-bb13-b7276205e73e,https://svgs.scryfall.io/sets/dci.svg?1787544000
+f04,"Friday Night Magic 2004",2004-01-01,https://api.scryfall.com/sets/10b8cbe8-4beb-496b-97d7-889a81dde83b,https://svgs.scryfall.io/sets/dci.svg?1787544000
+g04,"Judge Gift Cards 2004",2004-01-01,https://api.scryfall.com/sets/68b258e6-d659-457c-a3d6-9da5d7cd6aa1,https://svgs.scryfall.io/sets/dci.svg?1787544000
+dst,Darksteel,2004-02-06,https://api.scryfall.com/sets/e29cb2dd-1345-4032-abfe-e52e8c8ce074,https://svgs.scryfall.io/sets/dst.svg?1787544000
+5dn,"Fifth Dawn",2004-06-04,https://api.scryfall.com/sets/e4bc1b87-5476-463c-8640-4c414ecf1763,https://svgs.scryfall.io/sets/5dn.svg?1787544000
+chk,"Champions of Kamigawa",2004-10-01,https://api.scryfall.com/sets/6183d21f-a0af-4118-ba58-aca1d8719c01,https://svgs.scryfall.io/sets/chk.svg?1787544000
+unh,Unhinged,2004-11-19,https://api.scryfall.com/sets/4c8bc76a-05a5-43db-aaf0-34deb347b871,https://svgs.scryfall.io/sets/unh.svg?1787544000
+f05,"Friday Night Magic 2005",2005-01-01,https://api.scryfall.com/sets/ff1a761c-57d0-45b5-be9f-16019ce0f652,https://svgs.scryfall.io/sets/dci.svg?1787544000
+p05,"Magic Player Rewards 2005",2005-01-01,https://api.scryfall.com/sets/e7f182b7-cd28-46de-bce8-223e83a78ae0,https://svgs.scryfall.io/sets/dci.svg?1787544000
+g05,"Judge Gift Cards 2005",2005-01-01,https://api.scryfall.com/sets/0a722d87-0ce5-46e5-94e1-6f58f931a381,https://svgs.scryfall.io/sets/dci.svg?1787544000
+bok,"Betrayers of Kamigawa",2005-02-04,https://api.scryfall.com/sets/d4b88587-a1f5-4b47-9e24-78ec9e57bd0e,https://svgs.scryfall.io/sets/bok.svg?1787544000
+sok,"Saviors of Kamigawa",2005-06-03,https://api.scryfall.com/sets/4db16ad3-2b95-442f-bb6b-e9aa7fe7f769,https://svgs.scryfall.io/sets/sok.svg?1787544000
+9ed,"Ninth Edition",2005-07-29,https://api.scryfall.com/sets/e70c8572-4732-4e92-a140-b4e3c1c84c93,https://svgs.scryfall.io/sets/9ed.svg?1787544000
+rav,"Ravnica: City of Guilds",2005-10-07,https://api.scryfall.com/sets/15fccbe8-2825-41ca-9d0a-67aebdf91c4a,https://svgs.scryfall.io/sets/rav.svg?1787544000
+p06,"Magic Player Rewards 2006",2006-01-01,https://api.scryfall.com/sets/619f656b-94dc-4772-bc99-62bac48f1eb9,https://svgs.scryfall.io/sets/dci.svg?1787544000
+f06,"Friday Night Magic 2006",2006-01-01,https://api.scryfall.com/sets/40b38065-0746-4679-89c4-172197bba904,https://svgs.scryfall.io/sets/dci.svg?1787544000
+dci,"DCI Promos",2006-01-01,https://api.scryfall.com/sets/935e91e9-61c2-4b35-a85a-c08fef3b420b,https://svgs.scryfall.io/sets/dci.svg?1787544000
+g06,"Judge Gift Cards 2006",2006-01-01,https://api.scryfall.com/sets/be42d9f4-d1af-4b58-8efa-99484f478022,https://svgs.scryfall.io/sets/dci.svg?1787544000
+gpt,Guildpact,2006-02-03,https://api.scryfall.com/sets/594b4d09-8ce1-494d-bdb2-842c124bd087,https://svgs.scryfall.io/sets/gpt.svg?1787544000
+dis,Dissension,2006-05-05,https://api.scryfall.com/sets/fdebeda1-b95f-4343-8a94-d125821e6b5c,https://svgs.scryfall.io/sets/dis.svg?1787544000
+csp,Coldsnap,2006-07-21,https://api.scryfall.com/sets/1f4f105f-73e4-4f03-849e-82a204807847,https://svgs.scryfall.io/sets/csp.svg?1787544000
+cst,"Coldsnap Theme Decks",2006-07-21,https://api.scryfall.com/sets/fd92cc13-e08d-4793-ae51-c4bd5e98210f,https://svgs.scryfall.io/sets/csp.svg?1787544000
+tsp,"Time Spiral",2006-10-06,https://api.scryfall.com/sets/c1d109bc-ffd8-428f-8d7d-3f8d7e648046,https://svgs.scryfall.io/sets/tsp.svg?1787544000
+tsb,"Time Spiral Timeshifted",2006-10-06,https://api.scryfall.com/sets/6519be58-b8cb-4cd7-9f5b-4db23364715b,https://svgs.scryfall.io/sets/tsp.svg?1787544000
+hho,"Happy Holidays",2006-12-31,https://api.scryfall.com/sets/5ba8edcc-a729-4023-8a68-0280ad19337e,https://svgs.scryfall.io/sets/star.svg?1787544000
+f07,"Friday Night Magic 2007",2007-01-01,https://api.scryfall.com/sets/1afde513-cf57-40a6-9e4b-aab815dad104,https://svgs.scryfall.io/sets/dci.svg?1787544000
+g07,"Judge Gift Cards 2007",2007-01-01,https://api.scryfall.com/sets/4624619f-b5bf-4822-b364-8385a09a69da,https://svgs.scryfall.io/sets/dci.svg?1787544000
+p07,"Magic Player Rewards 2007",2007-01-01,https://api.scryfall.com/sets/c1a38fe6-73f4-4414-897b-f1215a7c948f,https://svgs.scryfall.io/sets/default.svg?1787544000
+plc,"Planar Chaos",2007-02-02,https://api.scryfall.com/sets/5a1b571c-73e9-4c14-b9d4-a62507d85789,https://svgs.scryfall.io/sets/plc.svg?1787544000
+fut,"Future Sight",2007-05-04,https://api.scryfall.com/sets/bf951ddb-4445-4923-87cb-3fe4ac3c6b9a,https://svgs.scryfall.io/sets/fut.svg?1787544000
+10e,"Tenth Edition",2007-07-13,https://api.scryfall.com/sets/a66a6124-0d81-488d-b080-91f5ba7fbad0,https://svgs.scryfall.io/sets/10e.svg?1787544000
+me1,"Masters Edition",2007-09-10,https://api.scryfall.com/sets/407d388d-1abf-4c1d-b0c6-f56280898a1a,https://svgs.scryfall.io/sets/me1.svg?1787544000
+lrw,Lorwyn,2007-10-12,https://api.scryfall.com/sets/30ec97cb-dca9-4bf4-a98b-310f9d8ceaff,https://svgs.scryfall.io/sets/lrw.svg?1787544000
+dd1,"Duel Decks: Elves vs. Goblins",2007-11-16,https://api.scryfall.com/sets/94bd6d6b-a3df-4f03-b25f-ee3f57f7f2da,https://svgs.scryfall.io/sets/dd1.svg?1787544000
+f08,"Friday Night Magic 2008",2008-01-01,https://api.scryfall.com/sets/1d9c28af-5035-4b6d-9944-62b51cfd688d,https://svgs.scryfall.io/sets/dci.svg?1787544000
+p08,"Magic Player Rewards 2008",2008-01-01,https://api.scryfall.com/sets/6c1d0a31-b5d2-421d-95f4-5816382f764f,https://svgs.scryfall.io/sets/default.svg?1787544000
+g08,"Judge Gift Cards 2008",2008-01-01,https://api.scryfall.com/sets/587e3ddb-7ffd-4e17-85e0-7846846d677f,https://svgs.scryfall.io/sets/dci.svg?1787544000
+mor,Morningtide,2008-02-01,https://api.scryfall.com/sets/c41550df-7b41-41a3-85ab-8612eb2f168f,https://svgs.scryfall.io/sets/mor.svg?1787544000
+shm,Shadowmoor,2008-05-02,https://api.scryfall.com/sets/c18c0ba1-2081-4808-9b2e-549bc3a666f3,https://svgs.scryfall.io/sets/shm.svg?1787544000
+eve,Eventide,2008-07-25,https://api.scryfall.com/sets/86b4dfef-f2d1-49d6-825d-7df6bda44357,https://svgs.scryfall.io/sets/eve.svg?1787544000
+drb,"From the Vault: Dragons",2008-08-29,https://api.scryfall.com/sets/c1cec8aa-5906-41d9-ae01-cbdde2e776fb,https://svgs.scryfall.io/sets/drb.svg?1787544000
+me2,"Masters Edition II",2008-09-22,https://api.scryfall.com/sets/7d51a13b-dcd2-4ec2-b3a7-c89288e00b4e,https://svgs.scryfall.io/sets/me2.svg?1787544000
+ala,"Shards of Alara",2008-10-03,https://api.scryfall.com/sets/d667aaec-09b7-4406-b6fa-60795132dc11,https://svgs.scryfall.io/sets/ala.svg?1787544000
+dd2,"Duel Decks: Jace vs. Chandra",2008-11-07,https://api.scryfall.com/sets/7161cc1c-adbd-479c-9125-df4c40b0e3ad,https://svgs.scryfall.io/sets/dd2.svg?1787544000
+g09,"Judge Gift Cards 2009",2009-01-01,https://api.scryfall.com/sets/cf3a6c7e-f8e1-4c3f-95da-8b4ad094f489,https://svgs.scryfall.io/sets/dci.svg?1787544000
+f09,"Friday Night Magic 2009",2009-01-01,https://api.scryfall.com/sets/a540bc4f-d0c3-4758-9636-547ec9df7fc9,https://svgs.scryfall.io/sets/dci.svg?1787544000
+p09,"Magic Player Rewards 2009",2009-01-01,https://api.scryfall.com/sets/824eec08-e609-41db-8de4-4e58d8aeb37d,https://svgs.scryfall.io/sets/default.svg?1787544000
+con,Conflux,2009-02-06,https://api.scryfall.com/sets/76b2db58-904c-4e49-8580-9f62f7b3cca4,https://svgs.scryfall.io/sets/con.svg?1787544000
+ddc,"Duel Decks: Divine vs. Demonic",2009-04-10,https://api.scryfall.com/sets/4a1b5533-e4a3-456e-9fb1-53e754402c23,https://svgs.scryfall.io/sets/ddc.svg?1787544000
+arb,"Alara Reborn",2009-04-30,https://api.scryfall.com/sets/db486ec5-141d-4781-9ee5-5456926934c1,https://svgs.scryfall.io/sets/arb.svg?1787544000
+m10,"Magic 2010",2009-07-17,https://api.scryfall.com/sets/0dba38a9-6b9d-4768-9831-4e03e8970a0b,https://svgs.scryfall.io/sets/m10.svg?1787544000
+v09,"From the Vault: Exiled",2009-08-28,https://api.scryfall.com/sets/6254693f-c620-4e47-8bab-01085f8c3ffb,https://svgs.scryfall.io/sets/v09.svg?1787544000
+hop,Planechase,2009-09-04,https://api.scryfall.com/sets/7137ffeb-eb1d-466c-a0d3-3157f52b1b10,https://svgs.scryfall.io/sets/hop.svg?1787544000
+me3,"Masters Edition III",2009-09-07,https://api.scryfall.com/sets/b65fb1f2-4768-4c70-8fdf-30a069ad592e,https://svgs.scryfall.io/sets/me3.svg?1787544000
+zen,Zendikar,2009-10-02,https://api.scryfall.com/sets/eb16a2bd-a218-4e4e-8339-4aa1afc0c8d2,https://svgs.scryfall.io/sets/zen.svg?1787544000
+ddd,"Duel Decks: Garruk vs. Liliana",2009-10-30,https://api.scryfall.com/sets/15f41db6-1810-475b-bf2c-24a488050a37,https://svgs.scryfall.io/sets/ddd.svg?1787544000
+h09,"Premium Deck Series: Slivers",2009-11-20,https://api.scryfall.com/sets/3a045e59-64b5-465d-9dbd-f4ddadf8f4dc,https://svgs.scryfall.io/sets/h09.svg?1787544000
+p10,"Magic Player Rewards 2010",2010-01-01,https://api.scryfall.com/sets/d871e33b-7086-4549-89d6-fedd4422161f,https://svgs.scryfall.io/sets/default.svg?1787544000
+f10,"Friday Night Magic 2010",2010-01-01,https://api.scryfall.com/sets/0790f41d-e012-46b7-b97c-bfeda3489a4f,https://svgs.scryfall.io/sets/dci.svg?1787544000
+g10,"Judge Gift Cards 2010",2010-01-01,https://api.scryfall.com/sets/f9a512bb-f2ab-4805-8480-16decaacab3a,https://svgs.scryfall.io/sets/dci.svg?1787544000
+wwk,Worldwake,2010-02-05,https://api.scryfall.com/sets/2f248ce6-c2a5-4c6f-a2be-0c593fbe173c,https://svgs.scryfall.io/sets/wwk.svg?1787544000
+dde,"Duel Decks: Phyrexia vs. the Coalition",2010-03-19,https://api.scryfall.com/sets/bf561626-56ca-4eb0-a2de-b84dbe7874f8,https://svgs.scryfall.io/sets/dde.svg?1787544000
+roe,"Rise of the Eldrazi",2010-04-23,https://api.scryfall.com/sets/eadb8a82-ec56-4623-b50e-42e7e60cb535,https://svgs.scryfall.io/sets/roe.svg?1787544000
+dpa,"Duels of the Planeswalkers",2010-06-04,https://api.scryfall.com/sets/491666a2-3de4-4214-8238-2dad9dfb5a7a,https://svgs.scryfall.io/sets/dpa.svg?1787544000
+arc,Archenemy,2010-06-18,https://api.scryfall.com/sets/8bc5ec64-18d5-4c81-96a1-8f619d81a019,https://svgs.scryfall.io/sets/arc.svg?1787544000
+m11,"Magic 2011",2010-07-16,https://api.scryfall.com/sets/485d2468-18c8-42a4-9482-ca1c51e0470e,https://svgs.scryfall.io/sets/m11.svg?1787544000
+v10,"From the Vault: Relics",2010-08-27,https://api.scryfall.com/sets/3e3ea3e8-3d63-481f-b3ec-03c4f50b602e,https://svgs.scryfall.io/sets/v10.svg?1787544000
+ddf,"Duel Decks: Elspeth vs. Tezzeret",2010-09-03,https://api.scryfall.com/sets/2a5a88d5-e2ac-4252-bc4e-62654b1f9a46,https://svgs.scryfall.io/sets/ddf.svg?1787544000
+som,"Scars of Mirrodin",2010-10-01,https://api.scryfall.com/sets/8f403072-9b22-4e69-8d59-22dc4c97fd8d,https://svgs.scryfall.io/sets/som.svg?1787544000
+td0,"Magic Online Theme Decks",2010-11-08,https://api.scryfall.com/sets/b432b6ae-1d7d-49b1-ab1c-93ae7195fa06,https://svgs.scryfall.io/sets/td0.svg?1787544000
+pd2,"Premium Deck Series: Fire and Lightning",2010-11-19,https://api.scryfall.com/sets/e0d91aba-be11-4ddd-96a4-4753e708458a,https://svgs.scryfall.io/sets/pd2.svg?1787544000
+f11,"Friday Night Magic 2011",2011-01-01,https://api.scryfall.com/sets/757ed42f-384b-450d-ab70-217cadca2847,https://svgs.scryfall.io/sets/star.svg?1787544000
+g11,"Judge Gift Cards 2011",2011-01-01,https://api.scryfall.com/sets/e9ec9f60-333b-48f7-8e73-5db562638a54,https://svgs.scryfall.io/sets/dci.svg?1787544000
+p11,"Magic Player Rewards 2011",2011-01-01,https://api.scryfall.com/sets/ba0f80c9-7a21-425b-8a02-cb17c2a50e36,https://svgs.scryfall.io/sets/default.svg?1787544000
+me4,"Masters Edition IV",2011-01-10,https://api.scryfall.com/sets/d38a13b7-6615-4c89-be7d-3b4eaacf1875,https://svgs.scryfall.io/sets/me4.svg?1787544000
+mbs,"Mirrodin Besieged",2011-02-04,https://api.scryfall.com/sets/f46c57e3-9301-4006-a6ca-06f3f65961fb,https://svgs.scryfall.io/sets/mbs.svg?1787544000
+ddg,"Duel Decks: Knights vs. Dragons",2011-04-01,https://api.scryfall.com/sets/cf842e69-7a05-48e2-adac-fd177087caf5,https://svgs.scryfall.io/sets/ddg.svg?1787544000
+nph,"New Phyrexia",2011-05-13,https://api.scryfall.com/sets/e8e356d8-6d01-4dab-aa07-d0999dc9359f,https://svgs.scryfall.io/sets/nph.svg?1787544000
+td2,"Duel Decks: Mirrodin Pure vs. New Phyrexia",2011-05-14,https://api.scryfall.com/sets/b240675e-3a95-498d-a3b5-949ec08f7003,https://svgs.scryfall.io/sets/td2.svg?1787544000
+cmd,"Commander 2011",2011-06-17,https://api.scryfall.com/sets/84ff1a64-4e69-4ed2-8c08-26206e3b97a0,https://svgs.scryfall.io/sets/cmd.svg?1787544000
+m12,"Magic 2012",2011-07-15,https://api.scryfall.com/sets/5cdd2643-229c-4441-a62a-c34e4b531e1c,https://svgs.scryfall.io/sets/m12.svg?1787544000
+v11,"From the Vault: Legends",2011-08-26,https://api.scryfall.com/sets/b83c0908-ae67-47eb-9099-7a1791ada84a,https://svgs.scryfall.io/sets/v11.svg?1787544000
+ddh,"Duel Decks: Ajani vs. Nicol Bolas",2011-09-02,https://api.scryfall.com/sets/bad1fe7e-27df-4999-821b-d477c2ec658d,https://svgs.scryfall.io/sets/ddh.svg?1787544000
+isd,Innistrad,2011-09-30,https://api.scryfall.com/sets/d1026945-2969-42b9-be53-f941405a58cb,https://svgs.scryfall.io/sets/isd.svg?1787544000
+pd3,"Premium Deck Series: Graveborn",2011-11-18,https://api.scryfall.com/sets/b6d6ba83-3b91-4203-8103-320cfa50f848,https://svgs.scryfall.io/sets/pd3.svg?1787544000
+l12,"League Tokens 2012",2012-01-01,https://api.scryfall.com/sets/43730e1c-6389-4bff-a1a2-447c50002992,https://svgs.scryfall.io/sets/default.svg?1787544000
+f12,"Friday Night Magic 2012",2012-01-01,https://api.scryfall.com/sets/6df07fcb-8b2a-43a6-82bc-97e92312a921,https://svgs.scryfall.io/sets/star.svg?1787544000
+j12,"Judge Gift Cards 2012",2012-01-01,https://api.scryfall.com/sets/d2de9024-04a9-487c-8ca7-9111fb2a0fe0,https://svgs.scryfall.io/sets/star.svg?1787544000
+dka,"Dark Ascension",2012-02-03,https://api.scryfall.com/sets/8052750a-aaf2-46fc-b46d-633f14124017,https://svgs.scryfall.io/sets/dka.svg?1787544000
+ddi,"Duel Decks: Venser vs. Koth",2012-03-30,https://api.scryfall.com/sets/a29e8ace-bbcd-4507-b159-7ec77d28f792,https://svgs.scryfall.io/sets/ddi.svg?1787544000
+avr,"Avacyn Restored",2012-05-04,https://api.scryfall.com/sets/039810a9-92d7-4f2d-b2d0-ca661ac586c0,https://svgs.scryfall.io/sets/avr.svg?1787544000
+pc2,"Planechase 2012",2012-06-01,https://api.scryfall.com/sets/9fb2f83e-7015-4aa9-808f-310ccf0fdb9c,https://svgs.scryfall.io/sets/pc2.svg?1787544000
+m13,"Magic 2013",2012-07-13,https://api.scryfall.com/sets/f9b0c6f4-8a4f-4f36-ad3c-e1e16fb8535d,https://svgs.scryfall.io/sets/m13.svg?1787544000
+v12,"From the Vault: Realms",2012-08-31,https://api.scryfall.com/sets/b9259658-67bf-451b-b78b-f5545129e9bd,https://svgs.scryfall.io/sets/v12.svg?1787544000
+ddj,"Duel Decks: Izzet vs. Golgari",2012-09-07,https://api.scryfall.com/sets/2dfea68b-b0c4-4f63-ba6c-36c9a6e3030f,https://svgs.scryfall.io/sets/ddj.svg?1787544000
+rtr,"Return to Ravnica",2012-10-05,https://api.scryfall.com/sets/80b2374d-c5f1-403e-9772-f6c806fd275e,https://svgs.scryfall.io/sets/rtr.svg?1787544000
+cm1,"Commander's Arsenal",2012-11-02,https://api.scryfall.com/sets/bf95efbe-b991-4f7c-b9e9-04f0bc59969a,https://svgs.scryfall.io/sets/cm1.svg?1787544000
+l13,"League Tokens 2013",2013-01-01,https://api.scryfall.com/sets/ff250c63-a900-4154-8b39-0bdeb03edabc,https://svgs.scryfall.io/sets/default.svg?1787544000
+j13,"Judge Gift Cards 2013",2013-01-01,https://api.scryfall.com/sets/e9d7337b-b74e-43ae-820e-a6d26b23c9f3,https://svgs.scryfall.io/sets/star.svg?1787544000
+f13,"Friday Night Magic 2013",2013-01-01,https://api.scryfall.com/sets/4f0f5416-2f39-4339-8b9a-5454d94a4ca6,https://svgs.scryfall.io/sets/star.svg?1787544000
+gtc,Gatecrash,2013-02-01,https://api.scryfall.com/sets/035a05f7-e020-4f50-a141-ed16ba704bd2,https://svgs.scryfall.io/sets/gtc.svg?1787544000
+ddk,"Duel Decks: Sorin vs. Tibalt",2013-03-15,https://api.scryfall.com/sets/529a5259-8a88-4baf-86a0-cd88098c3ce7,https://svgs.scryfall.io/sets/ddk.svg?1787544000
+wmc,"World Magic Cup Qualifiers",2013-04-06,https://api.scryfall.com/sets/b3bbcbc0-769d-42df-80f3-924385ac4f67,https://svgs.scryfall.io/sets/star.svg?1787544000
+dgm,"Dragon's Maze",2013-05-03,https://api.scryfall.com/sets/c8bd8520-cd98-45cd-b533-8d40c2087426,https://svgs.scryfall.io/sets/dgm.svg?1787544000
+mma,"Modern Masters",2013-06-07,https://api.scryfall.com/sets/0b7020f2-336d-4706-9ce6-f6710b9ebd5c,https://svgs.scryfall.io/sets/mma.svg?1787544000
+m14,"Magic 2014",2013-07-19,https://api.scryfall.com/sets/e03ee1c0-ecd2-4fcc-ac3c-e8fdb103a847,https://svgs.scryfall.io/sets/m14.svg?1787544000
+v13,"From the Vault: Twenty",2013-08-23,https://api.scryfall.com/sets/815577c6-652f-4171-8298-c1063c5bced1,https://svgs.scryfall.io/sets/v13.svg?1787544000
+ddl,"Duel Decks: Heroes vs. Monsters",2013-09-06,https://api.scryfall.com/sets/7dfc5406-c4cf-479d-b005-11e578752dc9,https://svgs.scryfall.io/sets/ddl.svg?1787544000
+ths,Theros,2013-09-27,https://api.scryfall.com/sets/69093d6f-e25a-41a4-8cf5-688d7f11c0fb,https://svgs.scryfall.io/sets/ths.svg?1787544000
+c13,"Commander 2013",2013-11-01,https://api.scryfall.com/sets/c62e6d4f-af8c-4f27-9bc8-361291890146,https://svgs.scryfall.io/sets/c13.svg?1787544000
+l14,"League Tokens 2014",2014-01-01,https://api.scryfall.com/sets/2a314e02-ee9d-453b-84a2-92cf55135ee6,https://svgs.scryfall.io/sets/default.svg?1787544000
+j14,"Judge Gift Cards 2014",2014-01-01,https://api.scryfall.com/sets/27b3e564-c016-47d4-8a63-55b0034f9e30,https://svgs.scryfall.io/sets/star.svg?1787544000
+f14,"Friday Night Magic 2014",2014-01-01,https://api.scryfall.com/sets/ed1404ce-ac05-4d93-8283-163a50bfc9b5,https://svgs.scryfall.io/sets/star.svg?1787544000
+bng,"Born of the Gods",2014-02-07,https://api.scryfall.com/sets/50a80fe4-a757-408f-ad23-52c5cc5f45cc,https://svgs.scryfall.io/sets/bng.svg?1787544000
+ddm,"Duel Decks: Jace vs. Vraska",2014-03-14,https://api.scryfall.com/sets/a80b4ba1-7485-4c16-b745-eeea904863c3,https://svgs.scryfall.io/sets/ddm.svg?1787544000
+jou,"Journey into Nyx",2014-05-02,https://api.scryfall.com/sets/204d2dca-1887-4721-9558-164aa7bbeb4f,https://svgs.scryfall.io/sets/jou.svg?1787544000
+md1,"Modern Event Deck 2014",2014-05-30,https://api.scryfall.com/sets/3c31de17-6766-448e-a4eb-878d83031f3e,https://svgs.scryfall.io/sets/md1.svg?1787544000
+cns,Conspiracy,2014-06-06,https://api.scryfall.com/sets/7d4ebb59-a50b-45b8-8fff-ab70767819a5,https://svgs.scryfall.io/sets/cns.svg?1787544000
+vma,"Vintage Masters",2014-06-16,https://api.scryfall.com/sets/a944551a-73fa-41cd-9159-e8d0e4674403,https://svgs.scryfall.io/sets/vma.svg?1787544000
+m15,"Magic 2015",2014-07-18,https://api.scryfall.com/sets/6ce49890-3b37-42a5-8932-dbeef1d7b62c,https://svgs.scryfall.io/sets/m15.svg?1787544000
+cp1,"Magic 2015 Clash Pack",2014-07-18,https://api.scryfall.com/sets/b1736f4e-cb0d-468a-9b4f-b08fb147cc17,https://svgs.scryfall.io/sets/star.svg?1787544000
+v14,"From the Vault: Annihilation",2014-08-22,https://api.scryfall.com/sets/21dd7ae2-1196-46d4-9acf-4ff9d82797be,https://svgs.scryfall.io/sets/v14.svg?1787544000
+ddn,"Duel Decks: Speed vs. Cunning",2014-09-05,https://api.scryfall.com/sets/163844e5-077e-4e2c-a0f0-fa33fbc7bb3b,https://svgs.scryfall.io/sets/ddn.svg?1787544000
+ktk,"Khans of Tarkir",2014-09-26,https://api.scryfall.com/sets/6c7a715c-ded9-449e-89b0-c665773e9c3c,https://svgs.scryfall.io/sets/ktk.svg?1787544000
+c14,"Commander 2014",2014-11-07,https://api.scryfall.com/sets/0980a6e2-eb78-4ad2-8396-cef08fce365e,https://svgs.scryfall.io/sets/c14.svg?1787544000
+evg,"Duel Decks Anthology: Elves vs. Goblins",2014-12-05,https://api.scryfall.com/sets/d5dbdea8-45f6-4d22-990b-6b6897f99d18,https://svgs.scryfall.io/sets/dd1.svg?1787544000
+dvd,"Duel Decks Anthology: Divine vs. Demonic",2014-12-05,https://api.scryfall.com/sets/02a67a0d-b4da-4ca9-be01-b0d78dc62ed0,https://svgs.scryfall.io/sets/ddc.svg?1787544000
+gvl,"Duel Decks Anthology: Garruk vs. Liliana",2014-12-05,https://api.scryfall.com/sets/db352daa-9827-44ca-ba19-511969a97689,https://svgs.scryfall.io/sets/ddd.svg?1787544000
+jvc,"Duel Decks Anthology: Jace vs. Chandra",2014-12-05,https://api.scryfall.com/sets/37832684-2fe0-4b06-842b-eec06e5a17cb,https://svgs.scryfall.io/sets/dd2.svg?1787544000
+l15,"League Tokens 2015",2015-01-01,https://api.scryfall.com/sets/e0fbbc6d-5427-4648-8dd7-6df1d5f30476,https://svgs.scryfall.io/sets/default.svg?1787544000
+f15,"Friday Night Magic 2015",2015-01-01,https://api.scryfall.com/sets/b34e3169-310e-4161-82c8-868b38b9cc91,https://svgs.scryfall.io/sets/star.svg?1787544000
+j15,"Judge Gift Cards 2015",2015-01-01,https://api.scryfall.com/sets/6f528eed-2bc2-4a27-bb27-937c211754b3,https://svgs.scryfall.io/sets/star.svg?1787544000
+cp2,"Fate Reforged Clash Pack",2015-01-23,https://api.scryfall.com/sets/a1bcdc11-74b2-4c86-880f-ae193857ae54,https://svgs.scryfall.io/sets/star.svg?1787544000
+frf,"Fate Reforged",2015-01-23,https://api.scryfall.com/sets/7bb5cb2b-081a-4c8c-b7e1-494046e6baa1,https://svgs.scryfall.io/sets/frf.svg?1787544000
+ddo,"Duel Decks: Elspeth vs. Kiora",2015-02-27,https://api.scryfall.com/sets/6b350326-34f3-43c6-8df5-2b1d9a61ceff,https://svgs.scryfall.io/sets/ddo.svg?1787544000
+dtk,"Dragons of Tarkir",2015-03-27,https://api.scryfall.com/sets/7e72625f-f320-4552-a719-d11e2f1853bd,https://svgs.scryfall.io/sets/dtk.svg?1787544000
+tpr,"Tempest Remastered",2015-05-06,https://api.scryfall.com/sets/41b3e002-ab58-46a0-8024-056ee843e267,https://svgs.scryfall.io/sets/tpr.svg?1787544000
+mm2,"Modern Masters 2015",2015-05-22,https://api.scryfall.com/sets/28cac015-43df-4e88-90d0-95dcdd894834,https://svgs.scryfall.io/sets/mm2.svg?1787544000
+cp3,"Magic Origins Clash Pack",2015-07-17,https://api.scryfall.com/sets/e6177218-1e8b-488e-8a4c-ef3af130b600,https://svgs.scryfall.io/sets/star.svg?1787544000
+ori,"Magic Origins",2015-07-17,https://api.scryfall.com/sets/0eeb9a9a-20ac-404d-b55f-aeb7a43a7f62,https://svgs.scryfall.io/sets/ori.svg?1787544000
+v15,"From the Vault: Angels",2015-08-21,https://api.scryfall.com/sets/bd5cb4e5-8090-4bd9-bcd4-89741056689b,https://svgs.scryfall.io/sets/v15.svg?1787544000
+ddp,"Duel Decks: Zendikar vs. Eldrazi",2015-08-28,https://api.scryfall.com/sets/0dbc7609-b12c-471a-bfd3-c57bc670c445,https://svgs.scryfall.io/sets/ddp.svg?1787544000
+bfz,"Battle for Zendikar",2015-10-02,https://api.scryfall.com/sets/91719374-7ac5-4afa-ada8-5da964dcf1d4,https://svgs.scryfall.io/sets/bfz.svg?1787544000
+exp,"Zendikar Expeditions",2015-10-02,https://api.scryfall.com/sets/f6ccda04-e8ef-4260-8453-9408d788bacf,https://svgs.scryfall.io/sets/exp.svg?1787544000
+c15,"Commander 2015",2015-11-13,https://api.scryfall.com/sets/ea6c99f9-5489-4504-b30c-c819fa3b1fd3,https://svgs.scryfall.io/sets/c15.svg?1787544000
+pz1,"Legendary Cube Prize Pack",2015-11-18,https://api.scryfall.com/sets/e1f3015e-fd53-4c01-aace-78f4372e63fb,https://svgs.scryfall.io/sets/pz1.svg?1787544000
+l16,"League Tokens 2016",2016-01-01,https://api.scryfall.com/sets/8e4b1749-a534-4b6c-b8b5-ec5ab49e276d,https://svgs.scryfall.io/sets/default.svg?1787544000
+j16,"Judge Gift Cards 2016",2016-01-01,https://api.scryfall.com/sets/a3490e7b-791b-4ed3-bd0c-6fb19b819150,https://svgs.scryfall.io/sets/star.svg?1787544000
+f16,"Friday Night Magic 2016",2016-01-01,https://api.scryfall.com/sets/820ba719-0234-4ca7-9d72-e0f8d56460bb,https://svgs.scryfall.io/sets/star.svg?1787544000
+ogw,"Oath of the Gatewatch",2016-01-22,https://api.scryfall.com/sets/cd51d245-8f95-45b0-ab5f-e2b3a3eb5dfe,https://svgs.scryfall.io/sets/ogw.svg?1787544000
+ddq,"Duel Decks: Blessed vs. Cursed",2016-02-26,https://api.scryfall.com/sets/9f6e1af2-3913-47d6-aa6a-81f34ec7224c,https://svgs.scryfall.io/sets/ddq.svg?1787544000
+w16,"Welcome Deck 2016",2016-04-08,https://api.scryfall.com/sets/b3a0e4a1-5f2c-44e1-8558-61e6dcd88fda,https://svgs.scryfall.io/sets/w16.svg?1787544000
+soi,"Shadows over Innistrad",2016-04-08,https://api.scryfall.com/sets/5e914d7e-c1e9-446c-a33d-d093c02b2743,https://svgs.scryfall.io/sets/soi.svg?1787544000
+ema,"Eternal Masters",2016-06-10,https://api.scryfall.com/sets/1f29f022-3ace-4c96-85e8-1f7b63aadf7e,https://svgs.scryfall.io/sets/ema.svg?1787544000
+emn,"Eldritch Moon",2016-07-22,https://api.scryfall.com/sets/5f0e4093-334f-4439-bbb5-a0affafd0ffc,https://svgs.scryfall.io/sets/emn.svg?1787544000
+v16,"From the Vault: Lore",2016-08-19,https://api.scryfall.com/sets/599b33cd-678b-4149-9e68-2a59da7d7f81,https://svgs.scryfall.io/sets/v16.svg?1787544000
+cn2,"Conspiracy: Take the Crown",2016-08-26,https://api.scryfall.com/sets/ad1b8847-1905-4080-9e26-80691ea7c1ef,https://svgs.scryfall.io/sets/cn2.svg?1787544000
+ddr,"Duel Decks: Nissa vs. Ob Nixilis",2016-09-02,https://api.scryfall.com/sets/20e10d8d-c2b0-4d3f-942d-28ae9e137c6e,https://svgs.scryfall.io/sets/ddr.svg?1787544000
+kld,Kaladesh,2016-09-30,https://api.scryfall.com/sets/d667e468-be8f-411f-a030-473d148deb74,https://svgs.scryfall.io/sets/kld.svg?1787544000
+mps,"Kaladesh Inventions",2016-09-30,https://api.scryfall.com/sets/910ea2a2-9f6a-4665-98f6-165ea7928952,https://svgs.scryfall.io/sets/mps.svg?1787544000
+c16,"Commander 2016",2016-11-11,https://api.scryfall.com/sets/3e0d713a-b5cb-4287-81b9-a57d4dcaf415,https://svgs.scryfall.io/sets/c16.svg?1787544000
+pz2,"Treasure Chest",2016-11-16,https://api.scryfall.com/sets/2661b143-8eac-4c73-9d93-549fe928bd96,https://svgs.scryfall.io/sets/pz2.svg?1787544000
+pca,"Planechase Anthology",2016-11-25,https://api.scryfall.com/sets/ceadd605-dfba-4998-b96d-e8e8138aa20f,https://svgs.scryfall.io/sets/pca.svg?1787544000
+l17,"League Tokens 2017",2017-01-01,https://api.scryfall.com/sets/c6c6c33c-9047-4cc7-8eca-64ddc733c78a,https://svgs.scryfall.io/sets/default.svg?1787544000
+j17,"Judge Gift Cards 2017",2017-01-01,https://api.scryfall.com/sets/6c69afe8-bb1e-466f-a46a-4a3e92351b25,https://svgs.scryfall.io/sets/star.svg?1787544000
+f17,"Friday Night Magic 2017",2017-01-01,https://api.scryfall.com/sets/690dae5c-2de4-4071-b77c-19883791f987,https://svgs.scryfall.io/sets/star.svg?1787544000
+aer,"Aether Revolt",2017-01-20,https://api.scryfall.com/sets/a4a0db50-8826-4e73-833c-3fd934375f96,https://svgs.scryfall.io/sets/aer.svg?1787544000
+mm3,"Modern Masters 2017",2017-03-17,https://api.scryfall.com/sets/02624962-f727-4c31-bbf2-a94fa6c5b653,https://svgs.scryfall.io/sets/mm3.svg?1787544000
+dds,"Duel Decks: Mind vs. Might",2017-03-31,https://api.scryfall.com/sets/758fe4d1-ce2b-4106-8cec-820841d730af,https://svgs.scryfall.io/sets/dds.svg?1787544000
+w17,"Welcome Deck 2017",2017-04-15,https://api.scryfall.com/sets/2027da7f-c82a-4080-af34-4b9edf7c5132,https://svgs.scryfall.io/sets/w17.svg?1787544000
+mp2,"Amonkhet Invocations",2017-04-28,https://api.scryfall.com/sets/c26402e7-838e-48db-a4b2-7abfc305998a,https://svgs.scryfall.io/sets/mp2.svg?1787544000
+akh,Amonkhet,2017-04-28,https://api.scryfall.com/sets/02d1c536-68bc-4208-9b65-7741ef1f9da8,https://svgs.scryfall.io/sets/akh.svg?1787544000
+cma,"Commander Anthology",2017-06-09,https://api.scryfall.com/sets/fd4d8463-0156-4c60-a40e-778762bb90e4,https://svgs.scryfall.io/sets/cma.svg?1787544000
+e01,"Archenemy: Nicol Bolas",2017-06-16,https://api.scryfall.com/sets/bf058cce-027d-4784-85e7-2750533a11df,https://svgs.scryfall.io/sets/e01.svg?1787544000
+hou,"Hour of Devastation",2017-07-14,https://api.scryfall.com/sets/65ff168b-bb94-47a5-a8f9-4ec6c213e768,https://svgs.scryfall.io/sets/hou.svg?1787544000
+c17,"Commander 2017",2017-08-25,https://api.scryfall.com/sets/5caec427-0c78-4c37-b4ec-30f7e0ba9abf,https://svgs.scryfall.io/sets/c17.svg?1787544000
+h17,"HasCon 2017",2017-09-20,https://api.scryfall.com/sets/2790698c-b015-4864-9eea-8b6964478432,https://svgs.scryfall.io/sets/h17.svg?1787544000
+xln,Ixalan,2017-09-29,https://api.scryfall.com/sets/fe0dad85-54bc-4151-9200-d68da84dd0f2,https://svgs.scryfall.io/sets/xln.svg?1787544000
+g17,"2017 Gift Pack",2017-10-20,https://api.scryfall.com/sets/e8b03e62-498f-49c9-8228-55436c7f9cb6,https://svgs.scryfall.io/sets/star.svg?1787544000
+ddt,"Duel Decks: Merfolk vs. Goblins",2017-10-24,https://api.scryfall.com/sets/c77df674-0ef5-47d9-ab22-56a6e1dc901c,https://svgs.scryfall.io/sets/ddt.svg?1787544000
+ima,"Iconic Masters",2017-11-17,https://api.scryfall.com/sets/741bcd30-7709-4133-8919-f4b46483bed7,https://svgs.scryfall.io/sets/ima.svg?1787544000
+e02,"Explorers of Ixalan",2017-11-24,https://api.scryfall.com/sets/a5531353-3534-4882-8802-0304e5c2bf64,https://svgs.scryfall.io/sets/e02.svg?1787544000
+v17,"From the Vault: Transform",2017-11-24,https://api.scryfall.com/sets/63c89a12-d115-4084-a4af-fceef40ca02f,https://svgs.scryfall.io/sets/v17.svg?1787544000
+ust,Unstable,2017-12-08,https://api.scryfall.com/sets/83491685-880d-41dd-a4af-47d2b3b17c10,https://svgs.scryfall.io/sets/ust.svg?1787544000
+f18,"Friday Night Magic 2018",2017-12-27,https://api.scryfall.com/sets/3a1c398c-c72b-4617-acae-3e6b06ae08d5,https://svgs.scryfall.io/sets/star.svg?1787544000
+j18,"Judge Gift Cards 2018",2018-01-01,https://api.scryfall.com/sets/71da38d2-c15a-45c4-97b2-a791a2fd695b,https://svgs.scryfall.io/sets/star.svg?1787544000
+rix,"Rivals of Ixalan",2018-01-19,https://api.scryfall.com/sets/2f7e40fc-772d-4a85-bfdd-01653c41d0fa,https://svgs.scryfall.io/sets/rix.svg?1787544000
+a25,"Masters 25",2018-03-16,https://api.scryfall.com/sets/41ee6e2f-69b3-4c53-8a8e-960f5e974cfc,https://svgs.scryfall.io/sets/a25.svg?1787544000
+ddu,"Duel Decks: Elves vs. Inventors",2018-04-06,https://api.scryfall.com/sets/01e30e53-f292-4c39-ab09-435b015877f5,https://svgs.scryfall.io/sets/ddu.svg?1787544000
+dom,Dominaria,2018-04-27,https://api.scryfall.com/sets/be1daba3-51c9-4e7e-9212-36e68addc26c,https://svgs.scryfall.io/sets/dom.svg?1787544000
+cm2,"Commander Anthology Volume II",2018-06-08,https://api.scryfall.com/sets/2ba5b1a3-40ed-422e-981d-56753004dfc6,https://svgs.scryfall.io/sets/cm2.svg?1787544000
+bbd,Battlebond,2018-06-08,https://api.scryfall.com/sets/95f97fbc-58ef-4645-982e-43e2db6f1124,https://svgs.scryfall.io/sets/bbd.svg?1787544000
+ss1,"Signature Spellbook: Jace",2018-06-15,https://api.scryfall.com/sets/a24031db-1378-420f-b671-bcaec52d6f6c,https://svgs.scryfall.io/sets/ss1.svg?1787544000
+gs1,"Global Series Jiang Yanggu & Mu Yanling",2018-06-22,https://api.scryfall.com/sets/19c285e9-68e0-45e1-b82b-ac6051eb43be,https://svgs.scryfall.io/sets/gs1.svg?1787544000
+m19,"Core Set 2019",2018-07-13,https://api.scryfall.com/sets/2f5f2509-56db-414d-9a7e-6e312ec3760c,https://svgs.scryfall.io/sets/m19.svg?1787544000
+ana,"Arena New Player Experience",2018-07-14,https://api.scryfall.com/sets/da9d7034-0e7f-4fd0-ad7e-c4517674a4c2,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+c18,"Commander 2018",2018-08-10,https://api.scryfall.com/sets/06ce6bc2-85cd-4cca-85b1-8c620d3e0902,https://svgs.scryfall.io/sets/c18.svg?1787544000
+grn,"Guilds of Ravnica",2018-10-05,https://api.scryfall.com/sets/597c6d4a-8212-4903-a6af-12c4ae9e13f0,https://svgs.scryfall.io/sets/grn.svg?1787544000
+med,"Mythic Edition",2018-10-05,https://api.scryfall.com/sets/08aabe3a-7c0e-4c48-b2c2-57dcb5a266a4,https://svgs.scryfall.io/sets/med.svg?1787544000
+gk1,"GRN Guild Kit",2018-11-02,https://api.scryfall.com/sets/600bdba8-0b12-454f-811c-438e0d9eb9b6,https://svgs.scryfall.io/sets/grn.svg?1787544000
+gnt,"Game Night",2018-11-16,https://api.scryfall.com/sets/cdbedc27-4f24-4d89-ace1-8da1b36ac78e,https://svgs.scryfall.io/sets/gnt.svg?1787544000
+g18,"M19 Gift Pack",2018-11-16,https://api.scryfall.com/sets/be071312-2af9-4c4a-bcba-b726ee1eabb1,https://svgs.scryfall.io/sets/m19.svg?1787544000
+uma,"Ultimate Masters",2018-12-07,https://api.scryfall.com/sets/2ec77b94-6d47-4891-a480-5d0b4e5c9372,https://svgs.scryfall.io/sets/uma.svg?1787544000
+rna,"Ravnica Allegiance",2019-01-25,https://api.scryfall.com/sets/97a7fd84-8d89-45a3-b48b-c951f6a3f9f1,https://svgs.scryfall.io/sets/rna.svg?1787544000
+gk2,"RNA Guild Kit",2019-02-15,https://api.scryfall.com/sets/ce193344-b2a8-4b56-8243-c6ba4f6e20ef,https://svgs.scryfall.io/sets/rna.svg?1787544000
+j19,"Judge Gift Cards 2019",2019-04-10,https://api.scryfall.com/sets/0fbc0a38-0462-47d1-b0a2-dcd401d044bd,https://svgs.scryfall.io/sets/star.svg?1787544000
+war,"War of the Spark",2019-05-03,https://api.scryfall.com/sets/ee044f0b-e101-4ead-8d0e-aa510aad4277,https://svgs.scryfall.io/sets/war.svg?1787544000
+mh1,"Modern Horizons",2019-06-14,https://api.scryfall.com/sets/d7efccd6-55bc-4fb8-9138-e72577510a99,https://svgs.scryfall.io/sets/mh1.svg?1787544000
+ss2,"Signature Spellbook: Gideon",2019-06-28,https://api.scryfall.com/sets/9ae53f04-9cbb-45db-8b5c-972fe847a984,https://svgs.scryfall.io/sets/ss2.svg?1787544000
+m20,"Core Set 2020",2019-07-12,https://api.scryfall.com/sets/4a787360-9767-4f44-80b1-2405dc5e39c7,https://svgs.scryfall.io/sets/m20.svg?1787544000
+c19,"Commander 2019",2019-08-23,https://api.scryfall.com/sets/0fa3ccbb-d86d-4a2e-a55e-c4979c4feeb2,https://svgs.scryfall.io/sets/c19.svg?1787544000
+eld,"Throne of Eldraine",2019-10-04,https://api.scryfall.com/sets/a90a7b2f-9dd8-4fc7-9f7d-8ea2797ec782,https://svgs.scryfall.io/sets/eld.svg?1787544000
+ptg,"Ponies: The Galloping",2019-10-22,https://api.scryfall.com/sets/d264b61b-bfb3-4388-be42-e34a1eaa00c2,https://svgs.scryfall.io/sets/ptg.svg?1787544000
+gn2,"Game Night 2019",2019-11-15,https://api.scryfall.com/sets/a72727dd-dbab-4158-a772-a08825735169,https://svgs.scryfall.io/sets/gn2.svg?1787544000
+ha1,"Historic Anthology 1",2019-11-21,https://api.scryfall.com/sets/73cccbc4-08d0-4d30-a262-fcb5106aab44,https://svgs.scryfall.io/sets/ha1.svg?1787544000
+sld,"Secret Lair Drop",2019-12-02,https://api.scryfall.com/sets/4d92a8a7-ccb0-437d-abdc-9d70fc5ed672,https://svgs.scryfall.io/sets/star.svg?1787544000
+j20,"Judge Gift Cards 2020",2020-01-01,https://api.scryfall.com/sets/1b90366b-7692-44ea-bd55-f17fa92869a5,https://svgs.scryfall.io/sets/archie.svg?1787544000
+thb,"Theros Beyond Death",2020-01-24,https://api.scryfall.com/sets/5f23a78d-cda1-462a-8be3-a62b40c34913,https://svgs.scryfall.io/sets/thb.svg?1787544000
+und,Unsanctioned,2020-02-29,https://api.scryfall.com/sets/fccfdf97-f5f2-43b4-9be9-9255414e6633,https://svgs.scryfall.io/sets/und.svg?1787544000
+ha2,"Historic Anthology 2",2020-03-12,https://api.scryfall.com/sets/fcbc31db-d64d-44ad-bdf8-a32b73892bf8,https://svgs.scryfall.io/sets/ha1.svg?1787544000
+c20,"Commander 2020",2020-04-17,https://api.scryfall.com/sets/f60ec786-1f8d-42f7-9abc-0d880fe243f6,https://svgs.scryfall.io/sets/c20.svg?1787544000
+iko,"Ikoria: Lair of Behemoths",2020-04-24,https://api.scryfall.com/sets/19feda43-15ab-427e-a0e4-148a4bf2b03a,https://svgs.scryfall.io/sets/iko.svg?1787544000
+ha3,"Historic Anthology 3",2020-05-21,https://api.scryfall.com/sets/a7821f29-e98a-4a32-a65f-f919870354a1,https://svgs.scryfall.io/sets/ha1.svg?1787544000
+slu,"Secret Lair: Ultimate Edition",2020-05-29,https://api.scryfall.com/sets/6333fd9a-d48e-497f-83fd-30609018e5cb,https://svgs.scryfall.io/sets/star.svg?1787544000
+ss3,"Signature Spellbook: Chandra",2020-06-26,https://api.scryfall.com/sets/4887d21f-71e7-4d7a-a079-e9521fd7e6d7,https://svgs.scryfall.io/sets/ss3.svg?1787544000
+m21,"Core Set 2021",2020-07-03,https://api.scryfall.com/sets/bc94aba1-7376-4e02-a12d-3a2efb66ab0f,https://svgs.scryfall.io/sets/m21.svg?1787544000
+jmp,Jumpstart,2020-07-17,https://api.scryfall.com/sets/0f6ccf25-a627-4263-86df-5757137f1696,https://svgs.scryfall.io/sets/jmp.svg?1787544000
+2xm,"Double Masters",2020-08-07,https://api.scryfall.com/sets/372dafe8-b5d1-4b81-998f-3ae96b59498a,https://svgs.scryfall.io/sets/2xm.svg?1787544000
+anb,"Arena Beginner Set",2020-08-13,https://api.scryfall.com/sets/fb2d12a7-a385-4ec0-b7fd-e2ff1796d7a8,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+akr,"Amonkhet Remastered",2020-08-13,https://api.scryfall.com/sets/915dabb1-b82a-432d-939d-d9b128e65582,https://svgs.scryfall.io/sets/akr.svg?1787544000
+znr,"Zendikar Rising",2020-09-25,https://api.scryfall.com/sets/f4e01fa7-b254-42dd-849f-69b58027a8c4,https://svgs.scryfall.io/sets/znr.svg?1787544000
+znc,"Zendikar Rising Commander",2020-09-25,https://api.scryfall.com/sets/25c6bd9b-4e10-40a4-b9b5-0f4d9b5852a1,https://svgs.scryfall.io/sets/znc.svg?1787544000
+zne,"Zendikar Rising Expeditions",2020-09-25,https://api.scryfall.com/sets/24e668b5-8312-498e-9bd7-c77a102bb55c,https://svgs.scryfall.io/sets/zne.svg?1787544000
+klr,"Kaladesh Remastered",2020-11-12,https://api.scryfall.com/sets/cff93939-c724-4ed0-9367-e1277d39ba70,https://svgs.scryfall.io/sets/klr.svg?1787544000
+cmr,"Commander Legends",2020-11-20,https://api.scryfall.com/sets/39de6fbf-1f11-48d0-8f04-f0407f6a0732,https://svgs.scryfall.io/sets/cmr.svg?1787544000
+cc1,"Commander Collection: Green",2020-12-04,https://api.scryfall.com/sets/4de7b6af-43e2-4cd8-990e-3927b65ba62f,https://svgs.scryfall.io/sets/cc1.svg?1787544000
+khc,"Kaldheim Commander",2021-02-05,https://api.scryfall.com/sets/d532ef25-e52b-4276-941a-3a1c095544b0,https://svgs.scryfall.io/sets/khc.svg?1787544000
+khm,Kaldheim,2021-02-05,https://api.scryfall.com/sets/43057fad-b1c1-437f-bc48-0045bce6d8c9,https://svgs.scryfall.io/sets/khm.svg?1787544000
+ha4,"Historic Anthology 4",2021-03-11,https://api.scryfall.com/sets/0c5ab7e5-7d12-45f2-9d58-7ed0acfcc0c6,https://svgs.scryfall.io/sets/ha1.svg?1787544000
+tsr,"Time Spiral Remastered",2021-03-19,https://api.scryfall.com/sets/11e90d1b-0502-43e6-b056-e24836523c13,https://svgs.scryfall.io/sets/tsr.svg?1787544000
+c21,"Commander 2021",2021-04-23,https://api.scryfall.com/sets/27bf6dbd-a9e1-4904-afa7-d28fc7745c4f,https://svgs.scryfall.io/sets/c21.svg?1787544000
+sta,"Strixhaven Mystical Archive",2021-04-23,https://api.scryfall.com/sets/5064a720-907f-4cb6-a425-766dc1dd7374,https://svgs.scryfall.io/sets/sta.svg?1787544000
+stx,"Strixhaven: School of Mages",2021-04-23,https://api.scryfall.com/sets/541c3c28-8747-40e5-a231-8e8f33234859,https://svgs.scryfall.io/sets/stx.svg?1787544000
+ha5,"Historic Anthology 5",2021-05-27,https://api.scryfall.com/sets/5278af8f-d212-48ea-924e-92aa8a4b495d,https://svgs.scryfall.io/sets/ha1.svg?1787544000
+mh2,"Modern Horizons 2",2021-06-18,https://api.scryfall.com/sets/c1c7eb8c-f205-40ab-a609-767cb296544e,https://svgs.scryfall.io/sets/mh2.svg?1787544000
+h1r,"Modern Horizons 1 Timeshifts",2021-06-18,https://api.scryfall.com/sets/7b3294cf-104e-43fb-8170-add3e78faca7,https://svgs.scryfall.io/sets/mh1.svg?1787544000
+afc,"Forgotten Realms Commander",2021-07-23,https://api.scryfall.com/sets/db1b46f9-893c-4623-9465-985ff6e4472c,https://svgs.scryfall.io/sets/afc.svg?1787544000
+afr,"Adventures in the Forgotten Realms",2021-07-23,https://api.scryfall.com/sets/e1ef87ba-ba92-4573-817f-543b996d2851,https://svgs.scryfall.io/sets/afr.svg?1787544000
+j21,"Jumpstart: Historic Horizons",2021-08-26,https://api.scryfall.com/sets/e1cc23bd-379b-4f2c-a4e0-83fc1e7be023,https://svgs.scryfall.io/sets/j21.svg?1787544000
+mic,"Midnight Hunt Commander",2021-09-24,https://api.scryfall.com/sets/7f9a4deb-715e-47d2-afac-3843ef92f39b,https://svgs.scryfall.io/sets/mic.svg?1787544000
+mid,"Innistrad: Midnight Hunt",2021-09-24,https://api.scryfall.com/sets/44b8eb8f-fa23-401a-98b5-1fbb9871128e,https://svgs.scryfall.io/sets/mid.svg?1787544000
+q06,"Pioneer Challenger Decks 2021",2021-10-15,https://api.scryfall.com/sets/ae1cbc8b-eb24-4e7e-9cd4-6691f5478767,https://svgs.scryfall.io/sets/star.svg?1787544000
+vow,"Innistrad: Crimson Vow",2021-11-19,https://api.scryfall.com/sets/8144b676-569f-4716-8005-bc8f0778f3fa,https://svgs.scryfall.io/sets/vow.svg?1787544000
+voc,"Crimson Vow Commander",2021-11-19,https://api.scryfall.com/sets/b2e444f7-41e6-4172-ba01-47d91d5e7bbc,https://svgs.scryfall.io/sets/voc.svg?1787544000
+p22,"Judge Gift Cards 2022",2022-01-01,https://api.scryfall.com/sets/a8c14f2c-e917-4919-9eb7-32c7cc37107a,https://svgs.scryfall.io/sets/archie.svg?1787544000
+cc2,"Commander Collection: Black",2022-01-28,https://api.scryfall.com/sets/78a7f4da-4838-4011-9f58-de8020d1fd2d,https://svgs.scryfall.io/sets/cc2.svg?1787544000
+dbl,"Innistrad: Double Feature",2022-01-28,https://api.scryfall.com/sets/5c1638d2-bce9-463e-b0ec-469336cb1bd2,https://svgs.scryfall.io/sets/star.svg?1787544000
+neo,"Kamigawa: Neon Dynasty",2022-02-18,https://api.scryfall.com/sets/59a2059f-5482-433f-8761-eb2e17859b71,https://svgs.scryfall.io/sets/neo.svg?1787544000
+nec,"Neon Dynasty Commander",2022-02-18,https://api.scryfall.com/sets/5b4d929d-bdf9-4bbf-858e-e248f53325ad,https://svgs.scryfall.io/sets/nec.svg?1787544000
+slx,"Universes Within",2022-03-03,https://api.scryfall.com/sets/3c318e12-9152-4300-a096-4f58a6438897,https://svgs.scryfall.io/sets/star.svg?1787544000
+q07,"Challenger Decks 2022",2022-04-01,https://api.scryfall.com/sets/05fccc6b-1c39-46b6-a492-ac9383a5abfe,https://svgs.scryfall.io/sets/star.svg?1787544000
+gdy,"Game Day Promos",2022-04-08,https://api.scryfall.com/sets/5f61e142-b5df-4bab-8f7d-81c2c088596d,https://svgs.scryfall.io/sets/star.svg?1787544000
+snc,"Streets of New Capenna",2022-04-29,https://api.scryfall.com/sets/df837242-8c15-42e4-b049-c933a02dc501,https://svgs.scryfall.io/sets/snc.svg?1787544000
+ncc,"New Capenna Commander",2022-04-29,https://api.scryfall.com/sets/c51de34b-d4d6-4179-a432-573744ded119,https://svgs.scryfall.io/sets/ncc.svg?1787544000
+clb,"Commander Legends: Battle for Baldur's Gate",2022-06-10,https://api.scryfall.com/sets/5e4c3fe8-fd57-4b20-ad56-c03790a16cea,https://svgs.scryfall.io/sets/clb.svg?1787544000
+hbg,"Alchemy Horizons: Baldur's Gate",2022-07-07,https://api.scryfall.com/sets/35528ede-7870-4598-a2ee-7f3d6464a74b,https://svgs.scryfall.io/sets/hbg.svg?1787544000
+2x2,"Double Masters 2022",2022-07-08,https://api.scryfall.com/sets/5a645837-b050-449f-ac90-1e7ccbf45031,https://svgs.scryfall.io/sets/2x2.svg?1787544000
+sch,"Store Championships",2022-07-09,https://api.scryfall.com/sets/211b56b9-961e-4eab-8245-a2f52dd9af47,https://svgs.scryfall.io/sets/star.svg?1787544000
+ha6,"Historic Anthology 6",2022-07-28,https://api.scryfall.com/sets/14717ba4-0497-4257-ae2f-2e0115230d4e,https://svgs.scryfall.io/sets/ha1.svg?1787544000
+ea1,"Explorer Anthology 1",2022-07-28,https://api.scryfall.com/sets/a4bc595f-421f-4cd0-9a27-2b9fd7c7c2ac,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+dmc,"Dominaria United Commander",2022-09-09,https://api.scryfall.com/sets/78076b27-f888-4723-b27c-44074accd261,https://svgs.scryfall.io/sets/dmc.svg?1787544000
+dmu,"Dominaria United",2022-09-09,https://api.scryfall.com/sets/4e47a6cd-cdeb-4b0f-8f24-cfe1a0127cb3,https://svgs.scryfall.io/sets/dmu.svg?1787544000
+unf,Unfinity,2022-10-07,https://api.scryfall.com/sets/b314f553-8f07-4ba9-96c8-16be7784eff3,https://svgs.scryfall.io/sets/unf.svg?1787544000
+40k,"Warhammer 40,000 Commander",2022-10-07,https://api.scryfall.com/sets/f35f5dd8-5b95-4f52-bbe7-1c62909a8d08,https://svgs.scryfall.io/sets/40k.svg?1787544000
+gn3,"Game Night: Free-for-All",2022-10-14,https://api.scryfall.com/sets/fe88ea3a-0e2c-44b9-9210-35bfdec1e288,https://svgs.scryfall.io/sets/gn3.svg?1787544000
+slc,"Secret Lair Countdown",2022-11-01,https://api.scryfall.com/sets/8224dce1-ca9c-45af-ac77-78bfc6042ae2,https://svgs.scryfall.io/sets/star.svg?1787544000
+brc,"The Brothers' War Commander",2022-11-18,https://api.scryfall.com/sets/81d56780-1efc-4487-9803-43d634ca13d0,https://svgs.scryfall.io/sets/brc.svg?1787544000
+brr,"The Brothers' War Retro Artifacts",2022-11-18,https://api.scryfall.com/sets/1dbdd608-c330-4199-901f-9d141ae03786,https://svgs.scryfall.io/sets/brr.svg?1787544000
+bot,Transformers,2022-11-18,https://api.scryfall.com/sets/59ed954b-74c0-4db3-8a2b-1d395e33288e,https://svgs.scryfall.io/sets/bot.svg?1787544000
+bro,"The Brothers' War",2022-11-18,https://api.scryfall.com/sets/4219a14e-6701-4ddd-a185-21dc054ab19b,https://svgs.scryfall.io/sets/bro.svg?1787544000
+30a,"30th Anniversary Edition",2022-11-28,https://api.scryfall.com/sets/c3cddb17-44d9-4abd-8d19-666f6c5171fe,https://svgs.scryfall.io/sets/30a.svg?1787544000
+scd,"Starter Commander Decks",2022-12-02,https://api.scryfall.com/sets/adc5d965-43ea-46bc-aebd-8a39282ce168,https://svgs.scryfall.io/sets/scd.svg?1787544000
+j22,"Jumpstart 2022",2022-12-02,https://api.scryfall.com/sets/247df475-e4ce-4e5e-9317-11892d2211e0,https://svgs.scryfall.io/sets/j22.svg?1787544000
+ea2,"Explorer Anthology 2",2022-12-13,https://api.scryfall.com/sets/c1dd276e-baf6-4f3c-ba8f-3c1bd0cdefb8,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+p23,"Judge Gift Cards 2023",2023-01-01,https://api.scryfall.com/sets/0ccafe7e-c9ee-4742-89fd-06f1e14eacb0,https://svgs.scryfall.io/sets/archie.svg?1787544000
+dmr,"Dominaria Remastered",2023-01-13,https://api.scryfall.com/sets/ca4c2884-e539-4b7f-980d-5d6a50220f2a,https://svgs.scryfall.io/sets/dmr.svg?1787544000
+onc,"Phyrexia: All Will Be One Commander",2023-02-10,https://api.scryfall.com/sets/8c5e86d4-ae2d-42f7-a0e5-0e4141eb953d,https://svgs.scryfall.io/sets/onc.svg?1787544000
+one,"Phyrexia: All Will Be One",2023-02-10,https://api.scryfall.com/sets/04bef644-343f-4230-95ee-255f29aa67a2,https://svgs.scryfall.io/sets/one.svg?1787544000
+unk,"Unknown Event",2023-02-15,https://api.scryfall.com/sets/d2703c4f-66b6-438d-9368-ebb55aa12e78,https://svgs.scryfall.io/sets/planeswalker.svg?1787544000
+slp,"Secret Lair Promo",2023-02-17,https://api.scryfall.com/sets/c325b3f9-51e1-416b-83b1-138f11790dd1,https://svgs.scryfall.io/sets/star.svg?1787544000
+sis,"Shadows of the Past",2023-03-21,https://api.scryfall.com/sets/5b046a48-760d-4192-a8e8-8725c9052a6e,https://svgs.scryfall.io/sets/sis.svg?1787544000
+sir,"Shadows over Innistrad Remastered",2023-03-21,https://api.scryfall.com/sets/c3694ff5-7b12-4f29-8d82-2c9b553ac60e,https://svgs.scryfall.io/sets/sir.svg?1787544000
+moc,"March of the Machine Commander",2023-04-21,https://api.scryfall.com/sets/6bba5de9-5afb-42af-a7eb-24ac854bf671,https://svgs.scryfall.io/sets/moc.svg?1787544000
+mul,"Multiverse Legends",2023-04-21,https://api.scryfall.com/sets/a3f8daea-b24e-4e5c-a4d9-ec8910e9078a,https://svgs.scryfall.io/sets/mul.svg?1787544000
+mom,"March of the Machine",2023-04-21,https://api.scryfall.com/sets/392f7315-dc53-40a3-a2cc-5482dbd498b3,https://svgs.scryfall.io/sets/mom.svg?1787544000
+mat,"March of the Machine: The Aftermath",2023-05-12,https://api.scryfall.com/sets/6727e43d-31b6-45b0-ae05-7a811ba72f70,https://svgs.scryfall.io/sets/mat.svg?1787544000
+ltc,"Tales of Middle-earth Commander",2023-06-23,https://api.scryfall.com/sets/e567c19c-0fe4-446e-a7bf-fce8a150cd2e,https://svgs.scryfall.io/sets/ltc.svg?1787544000
+ltr,"The Lord of the Rings: Tales of Middle-earth",2023-06-23,https://api.scryfall.com/sets/08078706-ac5d-439b-8f01-894d38751367,https://svgs.scryfall.io/sets/ltr.svg?1787544000
+ea3,"Explorer Anthology 3",2023-07-18,https://api.scryfall.com/sets/b94d7cb4-b974-4863-b741-b1619f3fcb73,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+ha7,"Historic Anthology 7",2023-07-18,https://api.scryfall.com/sets/da212dd5-8312-4723-b043-d9e9f2e479f2,https://svgs.scryfall.io/sets/ha1.svg?1787544000
+cmm,"Commander Masters",2023-08-04,https://api.scryfall.com/sets/cd05036f-2698-43e6-a48e-5c8d82f0a551,https://svgs.scryfall.io/sets/cmm.svg?1787544000
+wot,"Wilds of Eldraine: Enchanting Tales",2023-09-08,https://api.scryfall.com/sets/d1eba841-452b-4f81-88c9-b32973ac8176,https://svgs.scryfall.io/sets/wot.svg?1787544000
+woc,"Wilds of Eldraine Commander",2023-09-08,https://api.scryfall.com/sets/51c0814a-2db2-4182-9aac-77340e9a540d,https://svgs.scryfall.io/sets/woc.svg?1787544000
+woe,"Wilds of Eldraine",2023-09-08,https://api.scryfall.com/sets/79139661-13ee-43c4-8bad-a8c069f1a1df,https://svgs.scryfall.io/sets/woe.svg?1787544000
+who,"Doctor Who",2023-10-13,https://api.scryfall.com/sets/efdfdd99-cee7-4c11-a5e9-03d60f88bdd6,https://svgs.scryfall.io/sets/who.svg?1787544000
+spg,"Special Guests",2023-11-17,https://api.scryfall.com/sets/c01003a2-b3e2-4e7f-a26d-2348144c8056,https://svgs.scryfall.io/sets/spg.svg?1787544000
+rex,"Jurassic World Collection",2023-11-17,https://api.scryfall.com/sets/647b6fd3-6935-4b96-85a4-d0191487ea5a,https://svgs.scryfall.io/sets/rex.svg?1787544000
+lcc,"The Lost Caverns of Ixalan Commander",2023-11-17,https://api.scryfall.com/sets/d253edc3-5bc7-4cf1-9446-a8540dedffa5,https://svgs.scryfall.io/sets/lcc.svg?1787544000
+lci,"The Lost Caverns of Ixalan",2023-11-17,https://api.scryfall.com/sets/70169a6e-89d1-4a3a-aef7-3152958d55ac,https://svgs.scryfall.io/sets/lci.svg?1787544000
+rvr,"Ravnica Remastered",2024-01-12,https://api.scryfall.com/sets/fed2c8cd-ab92-44f6-808a-41e7809bcfe2,https://svgs.scryfall.io/sets/rvr.svg?1787544000
+mkc,"Murders at Karlov Manor Commander",2024-02-09,https://api.scryfall.com/sets/286c37ca-ba65-4d3e-8c5d-d1878d88fd95,https://svgs.scryfall.io/sets/mkc.svg?1787544000
+mkm,"Murders at Karlov Manor",2024-02-09,https://api.scryfall.com/sets/2b17794b-15c3-4796-ad6f-0887a0eceeca,https://svgs.scryfall.io/sets/mkm.svg?1787544000
+clu,"Ravnica: Clue Edition",2024-02-23,https://api.scryfall.com/sets/d4bfabcf-a859-43a4-9d8a-665533c8b174,https://svgs.scryfall.io/sets/clu.svg?1787544000
+pip,Fallout,2024-03-08,https://api.scryfall.com/sets/d84d7a49-2ef4-4808-83b4-8c65b4aa0e2d,https://svgs.scryfall.io/sets/pip.svg?1787544000
+otp,"Breaking News",2024-04-19,https://api.scryfall.com/sets/8b51294d-fc54-410c-83b2-0168837ede87,https://svgs.scryfall.io/sets/otp.svg?1787544000
+otj,"Outlaws of Thunder Junction",2024-04-19,https://api.scryfall.com/sets/55a85ebe-644e-4bef-8be8-5290408be3d1,https://svgs.scryfall.io/sets/otj.svg?1787544000
+big,"The Big Score",2024-04-19,https://api.scryfall.com/sets/14332d2c-ba93-4498-bf3f-9d601f88f783,https://svgs.scryfall.io/sets/big.svg?1787544000
+otc,"Outlaws of Thunder Junction Commander",2024-04-19,https://api.scryfall.com/sets/d6548798-0c10-4509-b71a-2d8b1d14665a,https://svgs.scryfall.io/sets/otc.svg?1787544000
+mh3,"Modern Horizons 3",2024-06-14,https://api.scryfall.com/sets/3ed80bb6-77e8-4aa7-8262-95377a38aba1,https://svgs.scryfall.io/sets/mh3.svg?1787544000
+h2r,"Modern Horizons 2 Timeshifts",2024-06-14,https://api.scryfall.com/sets/20e53d4f-2ce8-4d82-9c7c-e6378a0134ad,https://svgs.scryfall.io/sets/mh2.svg?1787544000
+m3c,"Modern Horizons 3 Commander",2024-06-14,https://api.scryfall.com/sets/f5e00721-cf99-43ba-bf16-b22d56d12c73,https://svgs.scryfall.io/sets/m3c.svg?1787544000
+acr,"Assassin's Creed",2024-07-05,https://api.scryfall.com/sets/54b67b0b-cd3f-4e0d-ac25-fef5d966409b,https://svgs.scryfall.io/sets/acr.svg?1787544000
+blb,Bloomburrow,2024-08-02,https://api.scryfall.com/sets/a2f58272-bba6-439d-871e-7a46686ac018,https://svgs.scryfall.io/sets/blb.svg?1787544000
+mb2,"Mystery Booster 2",2024-08-02,https://api.scryfall.com/sets/1e6879fe-2f29-4ad7-8d42-7f5bfb469f4a,https://svgs.scryfall.io/sets/mb2.svg?1787544000
+blc,"Bloomburrow Commander",2024-08-02,https://api.scryfall.com/sets/c0f860b9-a2d0-4fd7-bfac-a49ac60c84f1,https://svgs.scryfall.io/sets/blc.svg?1787544000
+dsc,"Duskmourn: House of Horror Commander",2024-09-27,https://api.scryfall.com/sets/4c822528-83c3-42c7-8708-dd1d37166819,https://svgs.scryfall.io/sets/dsc.svg?1787544000
+dsk,"Duskmourn: House of Horror",2024-09-27,https://api.scryfall.com/sets/a111d8a9-b647-48ec-afab-2b78f92173f5,https://svgs.scryfall.io/sets/dsk.svg?1787544000
+j25,"Foundations Jumpstart",2024-11-15,https://api.scryfall.com/sets/9201567c-bab5-4720-aac9-260e6741f115,https://svgs.scryfall.io/sets/j25.svg?1787544000
+fdc,"Foundations Commander",2024-11-15,https://api.scryfall.com/sets/2a0b24ac-7614-4a08-b58a-b64f7c173361,https://svgs.scryfall.io/sets/fdc.svg?1787544000
+fdn,Foundations,2024-11-15,https://api.scryfall.com/sets/a7ecb771-d1b6-4dec-8cf5-8d45179f21e0,https://svgs.scryfall.io/sets/fdn.svg?1787544000
+pio,"Pioneer Masters",2024-12-10,https://api.scryfall.com/sets/713c226b-d4d9-46e1-b9c9-a04689d90ff6,https://svgs.scryfall.io/sets/pio.svg?1787544000
+inr,"Innistrad Remastered",2025-01-24,https://api.scryfall.com/sets/b9618c8c-9f31-4b42-9798-2991893c27bf,https://svgs.scryfall.io/sets/inr.svg?1787544000
+dft,Aetherdrift,2025-02-14,https://api.scryfall.com/sets/23464cc2-a69c-427d-b8a7-08e5d80235d7,https://svgs.scryfall.io/sets/dft.svg?1787544000
+drc,"Aetherdrift Commander",2025-02-14,https://api.scryfall.com/sets/d33ef7a4-41bb-4f16-bad3-b3ee13c257e6,https://svgs.scryfall.io/sets/drc.svg?1787544000
+tdc,"Tarkir: Dragonstorm Commander",2025-04-11,https://api.scryfall.com/sets/bca9779c-0a0b-4ac1-8794-f3fc25549cf4,https://svgs.scryfall.io/sets/tdc.svg?1787544000
+tdm,"Tarkir: Dragonstorm",2025-04-11,https://api.scryfall.com/sets/1361ca81-1304-49a8-b2e6-e76a4aa4a8c3,https://svgs.scryfall.io/sets/tdm.svg?1787544000
+pa1,"Pioneer Anthology 1",2025-05-05,https://api.scryfall.com/sets/f254a2f7-eeac-4aeb-8487-8583bf39811c,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+fca,"Final Fantasy: Through the Ages",2025-06-13,https://api.scryfall.com/sets/5f2176db-3c44-459d-8a57-7c51e770a476,https://svgs.scryfall.io/sets/fca.svg?1787544000
+fic,"Final Fantasy Commander",2025-06-13,https://api.scryfall.com/sets/30659956-4558-4cbf-a65f-34cd00c89579,https://svgs.scryfall.io/sets/fic.svg?1787544000
+fin,"Final Fantasy",2025-06-13,https://api.scryfall.com/sets/d7beb4b7-e1ff-4d35-ab07-5700f17ea1ea,https://svgs.scryfall.io/sets/fin.svg?1787544000
+eoe,"Edge of Eternities",2025-08-01,https://api.scryfall.com/sets/452951cf-378b-4472-b7fe-572fe2af2ac0,https://svgs.scryfall.io/sets/eoe.svg?1787544000
+eoc,"Edge of Eternities Commander",2025-08-01,https://api.scryfall.com/sets/b6ec8c6b-b4e6-4cb4-84d6-06234ace3b44,https://svgs.scryfall.io/sets/eoc.svg?1787544000
+eos,"Edge of Eternities: Stellar Sights",2025-08-01,https://api.scryfall.com/sets/538306e5-d40a-44c0-b9df-2f6c4b130c9f,https://svgs.scryfall.io/sets/eos.svg?1787544000
+aa2,"Arena Anthology 2",2025-08-19,https://api.scryfall.com/sets/fd3518b9-cf68-447a-a71c-67d36bc56c4d,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+aa1,"Arena Anthology 1",2025-08-19,https://api.scryfall.com/sets/f89f6503-2fba-4920-a97d-6d55a2f6f4d8,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+aa4,"Arena Anthology 4",2025-09-23,https://api.scryfall.com/sets/67354f6b-6620-4cdc-ad3e-8bc0f3bcc614,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+aa3,"Arena Anthology 3",2025-09-23,https://api.scryfall.com/sets/55244c74-8af5-429e-ae99-2172acd7830b,https://svgs.scryfall.io/sets/mtga.svg?1787544000
+om1,"Through the Omenpaths",2025-09-23,https://api.scryfall.com/sets/8de005d3-cce0-4cc3-ae71-aa66f1d38487,https://svgs.scryfall.io/sets/om1.svg?1787544000
+omb,"Through the Omenpaths Bonus Sheet",2025-09-23,https://api.scryfall.com/sets/9ce7c941-1aa8-4455-aa05-493196674aed,https://svgs.scryfall.io/sets/omb.svg?1787544000
+mar,"Marvel Universe",2025-09-26,https://api.scryfall.com/sets/159f2a38-6a67-48fb-b583-2538554d70a3,https://svgs.scryfall.io/sets/mar.svg?1787544000
+spe,"Marvel's Spider-Man Eternal",2025-09-26,https://api.scryfall.com/sets/57f25bcf-c541-418d-87c2-57361d57d35e,https://svgs.scryfall.io/sets/spe.svg?1787544000
+spm,"Marvel's Spider-Man",2025-09-26,https://api.scryfall.com/sets/a1c7b891-9e96-434c-9994-be58b62b27f1,https://svgs.scryfall.io/sets/spm.svg?1787544000
+tle,"Avatar: The Last Airbender Eternal",2025-11-21,https://api.scryfall.com/sets/a75e6ceb-d62c-4063-8e96-f269e3a0b025,https://svgs.scryfall.io/sets/tle.svg?1787544000
+tla,"Avatar: The Last Airbender",2025-11-21,https://api.scryfall.com/sets/118f7e64-5caa-4cb7-99a8-184f4d3a7422,https://svgs.scryfall.io/sets/tla.svg?1787544000
+ecl,"Lorwyn Eclipsed",2026-01-23,https://api.scryfall.com/sets/5d293ad8-a749-4725-bd5c-c4e1db828bd0,https://svgs.scryfall.io/sets/ecl.svg?1787544000
+ecc,"Lorwyn Eclipsed Commander",2026-01-23,https://api.scryfall.com/sets/805b5a0c-f8bb-4555-86ea-eb9ec36a011a,https://svgs.scryfall.io/sets/ecc.svg?1787544000
+tmc,"Teenage Mutant Ninja Turtles Eternal",2026-03-06,https://api.scryfall.com/sets/178a07bb-cd54-4443-8b62-675e0c52cfe3,https://svgs.scryfall.io/sets/tmc.svg?1787544000
+pza,"Teenage Mutant Ninja Turtles Source Material",2026-03-06,https://api.scryfall.com/sets/59aecbd0-4c5b-4dd7-a0f2-ba16b4403c56,https://svgs.scryfall.io/sets/pza.svg?1787544000
+tmt,"Teenage Mutant Ninja Turtles",2026-03-06,https://api.scryfall.com/sets/03990f52-1d8a-4ce8-828a-c9bf633f0de6,https://svgs.scryfall.io/sets/tmt.svg?1787544000
+sos,"Secrets of Strixhaven",2026-04-24,https://api.scryfall.com/sets/e487c9ce-5e76-4756-bcd0-e4b7db5c38a3,https://svgs.scryfall.io/sets/sos.svg?1787544000
+soa,"Secrets of Strixhaven Mystical Archive",2026-04-24,https://api.scryfall.com/sets/f57497ce-4c8f-45e3-9cd9-395148357189,https://svgs.scryfall.io/sets/soa.svg?1787544000
+soc,"Secrets of Strixhaven Commander",2026-04-24,https://api.scryfall.com/sets/97fab8d1-480a-419d-ab14-663968e29b9c,https://svgs.scryfall.io/sets/soc.svg?1787544000
+msh,"Marvel Super Heroes",2026-06-26,https://api.scryfall.com/sets/ba9bf625-681c-4a4e-ab48-399b2fecac6b,https://svgs.scryfall.io/sets/msh.svg?1787544000
+msc,"Marvel Super Heroes Commander",2026-06-26,https://api.scryfall.com/sets/9d739461-c5ac-43a1-af41-3d5a585b5c8d,https://svgs.scryfall.io/sets/msc.svg?1787544000
+hob,"The Hobbit",2026-08-14,https://api.scryfall.com/sets/59218c23-cb7a-4fde-9cff-3f2f71af1308,https://svgs.scryfall.io/sets/hob.svg?1787544000
+hoc,"The Hobbit Eternal",2026-08-14,https://api.scryfall.com/sets/a185c905-5359-4f40-85c3-a3eae2ca4ff0,https://svgs.scryfall.io/sets/hoc.svg?1787544000
+slz,"The Zeta Set",2026-09-02,https://api.scryfall.com/sets/fbbad14d-1d42-4204-ade6-911876dc7c06,https://svgs.scryfall.io/sets/blank.svg?1787544000
+frc,"Reality Fracture Commander",2026-10-02,https://api.scryfall.com/sets/cfd10490-7397-4143-bda7-d388b877636f,https://svgs.scryfall.io/sets/frc.svg?1787544000
+fra,"Reality Fracture",2026-10-02,https://api.scryfall.com/sets/6595985e-39cf-4ca3-b43d-dd3e64749fdc,https://svgs.scryfall.io/sets/fra.svg?1787544000
+mbc,"Mystery Booster Commander Edition",2026-11-09,https://api.scryfall.com/sets/a4135564-9f37-4aaf-963a-90666f843e0d,https://svgs.scryfall.io/sets/mbc.svg?1787544000
+trc,"Star Trek Commander",2026-11-13,https://api.scryfall.com/sets/a38c10be-90b1-4bb9-bd74-46784a751ac3,https://svgs.scryfall.io/sets/trc.svg?1787544000
+trk,"Star Trek",2026-11-13,https://api.scryfall.com/sets/b47039dc-da5a-448c-8feb-e77d458108a6,https://svgs.scryfall.io/sets/trk.svg?1787544000
+sds,Stardates,2026-11-13,https://api.scryfall.com/sets/6c6374a8-d70e-410f-a3c4-978a18fdbaa0,https://svgs.scryfall.io/sets/sds.svg?1787544000
